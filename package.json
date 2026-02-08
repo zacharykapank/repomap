@@ -1,0 +1,30 @@
+{
+  "name": "repomap",
+  "private": false,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "dev:web": "npm run dev -w apps/web",
+    "dev:api": "npm run dev -w apps/api",
+    "build:web": "npm run build -w apps/web",
+    "build:api": "npm run build -w apps/api",
+    "build:engine": "cd engine && cargo build --release"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.0",
+    "typescript": "^5.7.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/zacharykapank/repomap.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zacharykapank/repomap/issues"
+  },
+  "homepage": "https://github.com/zacharykapank/repomap#readme"
+}
